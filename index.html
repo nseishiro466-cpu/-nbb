@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Math Checker - Logic Puzzle</title>
+    <style>
+        :root {
+            --primary-blue: #2563eb;
+            --primary-purple: #7c3aed;
+            --bg-white: #ffffff;
+            --text-dark: #1f2937;
+            --gray-light: #f3f4f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(124, 58, 237, 0.1);
+            border: 1px solid var(--gray-light);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .header h2 {
+            color: var(--primary-purple);
+            font-size: 1.5rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
+            color: white;
+        }
+
+        .result-box {
+            border-left: 4px solid var(--primary-blue);
+            padding-left: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .result-box p {
+            line-height: 1.6;
+            margin: 0.5rem 0;
+        }
+
+        .steps-title {
+            color: var(--primary-blue);
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .step-item {
+            background-color: var(--gray-light);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            transition: transform 0.2s;
+        }
+
+        .step-item:hover {
+            transform: translateX(5px);
+            border-right: 3px solid var(--primary-purple);
+        }
+
+        .note {
+            margin-top: 1.5rem;
+            font-style: italic;
+            color: var(--primary-purple);
+            font-size: 0.9rem;
+            text-align: center;
+            border-top: 1px dashed #ddd;
+            padding-top: 1rem;
+        }
+
+        b {
+            color: var(--primary-blue);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="status-badge">KẾT QUẢ KIỂM TRA</div>
+        <h2>Trạng thái: ĐÚNG</h2>
+    </div>
+
+    <div class="result-box">
+        <p><b>Nhận xét:</b> Chúc mừng! Bạn đã giải quyết bài toán rất xuất sắc. Bạn đã nhìn ra cái bẫy ở "1 chiếc giày" và áp dụng đúng thứ tự phép tính.</p>
+    </div>
+
+    <div class="steps-title">
+        <span>🔵</span> HƯỚNG DẪN GIẢI CHI TIẾT
+    </div>
+
+    <div class="step-item">
+        <b>Bước 1:</b> 👒 + 👒 + 👒 = 30 → 1 cái mũ = <b>10</b>
+    </div>
+    <div class="step-item">
+        <b>Bước 2:</b> 10 + 👦 + 👦 = 24 → Bạn nhỏ = <b>7</b>
+    </div>
+    <div class="step-item">
+        <b>Bước 3:</b> 7 + 👟👟 + 👟👟 = 15 → 1 đôi giày = 4 → 1 chiếc = <b>2</b>
+    </div>
+    <div class="step-item">
+        <b>Bước 4:</b> 10 + (7 × 2) = 10 + 14 = <b>24</b>
+    </div>
+
+    <div class="note">
+        ⚛️ Lưu ý: Luôn ưu tiên phép nhân trước, phép cộng sau!
+    </div>
+</div>
+
+</body>
+</html>
